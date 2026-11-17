@@ -1,0 +1,14 @@
+# Compilados e Binários Java
+*.class
+out/
+bin/
+build/
+target/
+
+# Ambientes e IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
